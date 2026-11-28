@@ -1,0 +1,3 @@
+com\ecoclean\gateway\security\JwtAuthenticationFilter.class
+com\ecoclean\gateway\ApiGatewayApplication.class
+com\ecoclean\gateway\config\CorsConfig.class
